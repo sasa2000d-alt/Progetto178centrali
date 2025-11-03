@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { margin: 0; }
+/* Forza l’uso dei colori della pagina anche se è attivo High Contrast */
+@media (forced-colors: active) {
+  :root, body, header, main, aside, button, input, label, div, span {
+    forced-color-adjust: none;
+  }
+}
